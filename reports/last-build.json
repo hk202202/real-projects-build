@@ -1,0 +1,10 @@
+{
+  "projects": [
+    {"name": "agentfold", "status": "ok"},
+    {"name": "jsonmend", "status": "ok"},
+    {"name": "iamscope", "status": "ok"},
+    {"name": "ai-study-planner", "status": "ok"},
+    {"name": "tokenmeter", "status": "skipped"},
+    {"name": "ctxpack", "status": "skipped"}
+  ]
+}
