@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-30",
+  "localRoot": "build/Real Projects",
+  "projects": [
+    {
+      "name": "agentfold",
+      "repo": "hk202202/agentfold",
+      "cloneUrl": "https://github.com/hk202202/agentfold.git",
+      "kind": "python",
+      "build": "pip install -e ."
+    },
+    {
+      "name": "jsonmend",
+      "repo": "hk202202/jsonmend",
+      "cloneUrl": "https://github.com/hk202202/jsonmend.git",
+      "kind": "python",
+      "build": "pip install -e ."
+    },
+    {
+      "name": "iamscope",
+      "repo": "hk202202/iamscope",
+      "cloneUrl": "https://github.com/hk202202/iamscope.git",
+      "kind": "python",
+      "build": "pip install -e ."
+    },
+    {
+      "name": "ai-study-planner",
+      "repo": "hk202202/ai-study-planner",
+      "cloneUrl": "https://github.com/hk202202/ai-study-planner.git",
+      "kind": "fullstack",
+      "build": "npm --prefix frontend ci && npm --prefix frontend run build"
+    },
+    {
+      "name": "tokenmeter",
+      "repo": "hk202202/tokenmeter",
+      "cloneUrl": "https://github.com/hk202202/tokenmeter.git",
+      "kind": "stub",
+      "build": "skip"
+    },
+    {
+      "name": "ctxpack",
+      "repo": "hk202202/ctxpack",
+      "cloneUrl": "https://github.com/hk202202/ctxpack.git",
+      "kind": "stub",
+      "build": "skip"
+    }
+  ]
+}
